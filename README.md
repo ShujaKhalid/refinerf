@@ -1,19 +1,8 @@
-# RefiNeRF: Modelling dynamic neural radiance fields with inconsistent or missing camera parameters
+# RefiNeRF
 
-Paper: https://arxiv.org/abs/2303.08695
-Venue: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV - 2024)
-Status: Submitted (In review)
+RefiNeRF models dynamic neural radiance fields with inconsistent or missing camera parameters. Read the [paper](https://arxiv.org/abs/2303.08695) for the method, then explore the [dynamic model](dnerf/) and [ablation script](ablation_runner.sh).
 
-### NOTE: This is an early release of the project and you might encounter some bugs - please open an issue if you do. I still have quite a few TODOs in the code. Pull requests are welcome :)
-
-### NOTE: This code borrows heavily from https://github.com/ShujaKhalid/wildNeRF - In case of issues, please refer to it if I'm not able to get back to you in time.
-
-### TODO: 
-1. Refactor code and attend to in-code TODOs and FIXMEs (about 50)
-2. Add tests to ensure compliance when using the repo on custom datasets   
-3. ~~Add ablation study files and scripts (along with associated outputs)~~
-4. Add gif outputs to README for training and inference
-5. ~~Add COLMAP instructions~~
+This early research release builds on [wildNeRF](https://github.com/ShujaKhalid/wildNeRF). Custom datasets may require changes to the training code.
 
 ## Installation 
 
